@@ -1,0 +1,22 @@
+[
+  {
+    "name": "teacher",
+    "role": "Faculty Teacher",
+    "department": "Computer Science",
+    "photoUrl": "",
+    "email": "teacher@csacademy.edu",
+    "authProvider": "password",
+    "status": "Active",
+    "lastLogin": "Active Now"
+  },
+  {
+    "name": "System Administrator",
+    "role": "Administrator",
+    "department": "Administration & IT",
+    "photoUrl": "",
+    "email": "admin@csacademy.edu",
+    "authProvider": "password",
+    "status": "Active",
+    "lastLogin": "Active Now"
+  }
+]

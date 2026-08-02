@@ -1,0 +1,6 @@
+{
+  "name": "Smart Attendance Management System (SAMS)",
+  "description": "Professional Smart Attendance Management System with live webcam barcode scanning, student records, analytics, and reporting.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,11 @@
+{
+  "schoolName": "CS ACADEMY",
+  "schoolLogo": "",
+  "attendanceStartTime": "08:50",
+  "lateThresholdTime": "09:05",
+  "theme": "dark",
+  "autoBackup": true,
+  "soundEnabled": true,
+  "cameraDeviceId": "default",
+  "academicYear": "2025-2026"
+}

@@ -1,0 +1,35 @@
+# =========================================================
+# SAMS Pro - Smart Attendance Management System
+# System & Dependency Requirements
+# =========================================================
+
+# 1. System Requirements:
+# ------------------------
+Node.js >= 18.0.0 (Recommended: Node.js 20.x LTS)
+npm >= 9.0.0
+Modern Web Browser (Google Chrome, Mozilla Firefox, Microsoft Edge, or Safari)
+Webcam / Camera (Required for physical barcode scanning; built-in or USB webcam)
+
+# 2. Key NPM Production Dependencies:
+# -----------------------------------
+react>=19.0.1
+react-dom>=19.0.1
+vite>=6.2.3
+@zxing/library>=0.23.0
+@zxing/browser>=0.2.1
+jsbarcode>=3.12.3
+jspdf>=4.2.1
+jspdf-autotable>=5.0.8
+xlsx>=0.18.5
+recharts>=3.10.1
+motion>=12.23.24
+lucide-react>=0.546.0
+canvas-confetti>=1.9.4
+express>=4.21.2
+
+# 3. Development Dependencies:
+# ----------------------------
+typescript~5.8.2
+tailwindcss>=4.1.14
+@tailwindcss/vite>=4.1.14
+tsx>=4.21.0
